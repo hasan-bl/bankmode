@@ -10,8 +10,8 @@ jars (`api`, `provider`, `aidl`, `shared`) from Maven Central (`dev.rikka.shizuk
 
     ./build.sh
 
-Signing key: `/workspace/bankmode-keystore.jks`, alias `bankmode`, store/key password `bankmode2026`.
-Keep that keystore: updates must be signed with the same key to install over the old app.
+Signing: releases are signed with a private keystore held by the author (alias `bankmode`), kept out of
+this repository. Updates must be signed with that same key to install over an existing copy.
 
 ## How the switch works
 - `A11y` reads/writes `Settings.Secure.enabled_accessibility_services` and `accessibility_enabled`.
